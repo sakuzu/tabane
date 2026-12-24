@@ -89,4 +89,4 @@ implementations have versions of their own.
 
 ## License
 
-Apache License 2.0 ([LICENSE](LICENSE)).
+Copyright 2026 SAKAIDA Atsushi. Licensed under the Apache License 2.0 ([LICENSE](LICENSE)).

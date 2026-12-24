@@ -85,4 +85,4 @@ Tabane は、列の意味を決めません。行の索引や検索、複数の�
 
 ## ライセンス
 
-Apache License 2.0 ([LICENSE](LICENSE))。
+Copyright 2026 SAKAIDA Atsushi。ライセンスは Apache License 2.0 です ([LICENSE](LICENSE))。
