@@ -5,7 +5,7 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The versions a
 format, apart from the versions of its implementations, and each version published is tagged
 `vX.Y.Z`.
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-24
 
 The first version. The bytes it gives stay as they are for as long as the major version is 1
 ([The version](SPEC.md#the-version)).
