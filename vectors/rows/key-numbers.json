@@ -1,0 +1,57 @@
+{
+  "description": "Keys of the largest numbers a page writes a key by (2^53 - 2), each in a place that is not the first of its page: one row, two rows whose numbers follow each other (the form 0), two rows with a number between them (the form 1), and the key of 2^53 - 1, written as a string",
+  "input": {
+    "parent": "",
+    "stem": "V",
+    "columns": {},
+    "rows": [
+      {"id":"1AAAAAAAAAAAA-1","parent":"a","key":"x0"},
+      {"id":"1AAAAAAAAAAAA-2","parent":"a","key":"x1"},
+      {"id":"1AAAAAAAAAAAA-3","parent":"a","key":"x2"},
+      {"id":"1AAAAAAAAAAAA-4","parent":"b","key":"V119lz2uNeKeo"},
+      {"id":"1AAAAAAAAAAAA-5","parent":"c","key":"V119lz2uNeKen"},
+      {"id":"1AAAAAAAAAAAA-6","parent":"c","key":"V119lz2uNeKeo"},
+      {"id":"1AAAAAAAAAAAA-7","parent":"d","key":"V119lz2uNeKem"},
+      {"id":"1AAAAAAAAAAAA-8","parent":"d","key":"V119lz2uNeKeo"},
+      {"id":"1AAAAAAAAAAAA-9","parent":"e","key":"V119lz2uNeKeo"},
+      {"id":"1AAAAAAAAAAAA-A","parent":"e","key":"V119lz2uNeKep"}
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "a269c1891637d54ce7a3785f7bf77aab4c0a5e2f2123219609c96e172c2e1902",
+      "rows": 10,
+      "partEnds": [8,135],
+      "content": "54424e4201010a7f0a0115294a5294a5294a0101010a0503016101035631310002783000027831000278320101620003563131feffffffffffff0f0201630003563131fdffffffffffff0f0201640103563131fdffffffffffff0fffffffffffffff0f0201650103563131ffffffffffffff0f000d563131396c7a32754e654b65700000000000",
+      "stored": "54424e4602000808007f7f0054424e4201010a7f0a0115294a5294a5294a0101010a0503016101035631310002783000027831000278320101620003563131feffffffffffff0f0201630003563131fdffffffffffff0f0201640103563131fdffffffffffff0fffffffffffffff0f0201650103563131ffffffffffffff0f000d563131396c7a32754e654b65700000000000",
+      "zstd": "54424e4602000808017f690054424e4201010a7f28b52ffd207f05030094040a0115294a5294a5294a0101010a05030161010356313100027830000278320101620003563131feff0f020163fd64016501ffff0f000d563131396c7a32754e654b6570000000000009004000085cea22670b0047506ce6655c7bb71627"
+    }
+  ],
+  "rows": [
+    {"id":"1AAAAAAAAAAAA-1","parent":"a","key":"x0","values":{}},
+    {"id":"1AAAAAAAAAAAA-2","parent":"a","key":"x1","values":{}},
+    {"id":"1AAAAAAAAAAAA-3","parent":"a","key":"x2","values":{}},
+    {"id":"1AAAAAAAAAAAA-4","parent":"b","key":"V119lz2uNeKeo","values":{}},
+    {"id":"1AAAAAAAAAAAA-5","parent":"c","key":"V119lz2uNeKen","values":{}},
+    {"id":"1AAAAAAAAAAAA-6","parent":"c","key":"V119lz2uNeKeo","values":{}},
+    {"id":"1AAAAAAAAAAAA-7","parent":"d","key":"V119lz2uNeKem","values":{}},
+    {"id":"1AAAAAAAAAAAA-8","parent":"d","key":"V119lz2uNeKeo","values":{}},
+    {"id":"1AAAAAAAAAAAA-9","parent":"e","key":"V119lz2uNeKeo","values":{}},
+    {"id":"1AAAAAAAAAAAA-A","parent":"e","key":"V119lz2uNeKep","values":{}}
+  ],
+  "manifest": {
+    "coordinateSystem": {"system":"plane"},
+    "entries": [
+      {
+        "digest": "a269c1891637d54ce7a3785f7bf77aab4c0a5e2f2123219609c96e172c2e1902",
+        "rowCount": 10,
+        "contentBytes": 135,
+        "extent": null,
+        "ids": [["1AAAAAAAAAAAA",1,10,10]],
+        "keyRange": {"parents":["a","b","c","d","e"],"first":"x0","last":"V119lz2uNeKep"}
+      }
+    ],
+    "content": "54424e4d070406626c6f636b73060107060c636f6e74656e7442797465730387020664696765737405406132363963313839313633376435346365376133373835663762663737616162346330613565326632313233323139363039633936653137326332653139303206657874656e74000369647306010604050d314141414141414141414141410301030a030a086b657952616e6765070305666972737405027830046c617374050d563131396c7a32754e654b657007706172656e7473060505016105016205016305016405016508726f77436f756e74030a10636f6f7264696e61746553797374656d07010673797374656d0505706c616e6509706172746974696f6e0701047479706505056f7264657206746162616e650301",
+    "digest": "56d95c6dc53de18847dbf7b7c81c59d40101b542e0e68b7cf49fe76731b4ec27"
+  }
+}

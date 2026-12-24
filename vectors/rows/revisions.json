@@ -1,0 +1,98 @@
+{
+  "description": "What created the rows and the revisions of their cells, from three origins",
+  "input": {
+    "parent": "L",
+    "stem": "k",
+    "columns": {"at":"shape","data":"struct"},
+    "rows": [
+      {
+        "id": "1AAAAAAAAAAAA-A",
+        "created": [1,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[0,0]},"data":{"name":"n0"}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-B",
+        "created": [1,"1AAAAAAAAAAAA",1],
+        "revisions": {"data.name":[12,"F000000000001",4],"at":[13,"0000000000002",1]},
+        "values": {"at":{"name":"","depth":0,"points":[1,1]},"data":{}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-C",
+        "created": [1,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[2,2]},"data":{"name":"n2"}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-D",
+        "created": [1,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[3,3]},"data":{}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-E",
+        "created": [9,"F000000000001",3],
+        "values": {"at":{"name":"","depth":0,"points":[4,4]},"data":{"name":"n4"}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-F",
+        "created": [9,"F000000000001",3],
+        "revisions": {"$place":[20,"1AAAAAAAAAAAA",7]},
+        "values": {"at":{"name":"","depth":0,"points":[5,5]},"data":{}}
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "86099adf192b2465cc110c0c83254e1d28ebcb2e7921f9b4da7766236cd6e2ab",
+      "rows": 6,
+      "partEnds": [9,168],
+      "content": "54424e420101069f01060315294a5294a5294af000000000000001000000000000000201010a060106014c00036b3131000102010001040901030200020261740000010000010101010101003f0600010101010106000101010101000004646174610301046e616d650005000500050000000300010203026e30026e32026e34030624706c61636502617409646174612e6e616d65030100010d02010000020c0104040000140007",
+      "stored": "54424e4602000909009f019f010054424e420101069f01060315294a5294a5294af000000000000001000000000000000201010a060106014c00036b3131000102010001040901030200020261740000010000010101010101003f0600010101010106000101010101000004646174610301046e616d650005000500050000000300010203026e30026e32026e34030624706c61636502617409646174612e6e616d65030100010d02010000020c0104040000140007",
+      "zstd": "54424e4602000909019f0184010054424e420101069f0128b52ffd209fdd0300024718229029e9ffffffbf7d7cf7c92809b1f73f1ea1b0d817bc543b12eea8ab9e20b2a54c01810b9f12077d96c0690826ba428f93500eca16ab8ad5c4aa95db038626b712eda283a4578c195d7b8d4ce22c779c88dda0a212909d5f9ec652713c8dc15409004f8520aa70727755326899c1dd75a9e600e2162401"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-A",
+      "parent": "L",
+      "key": "k1111",
+      "created": [1,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[0,0]},"data":{"name":"n0"}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-B",
+      "parent": "L",
+      "key": "k1112",
+      "created": [1,"1AAAAAAAAAAAA",1],
+      "revisions": {"at":[13,"0000000000002",1],"data.name":[12,"F000000000001",4]},
+      "values": {"at":{"name":"","depth":0,"points":[1,1]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-C",
+      "parent": "L",
+      "key": "k1113",
+      "created": [1,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[2,2]},"data":{"name":"n2"}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-D",
+      "parent": "L",
+      "key": "k1114",
+      "created": [1,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[3,3]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-E",
+      "parent": "L",
+      "key": "k1115",
+      "created": [9,"F000000000001",3],
+      "values": {"at":{"name":"","depth":0,"points":[4,4]},"data":{"name":"n4"}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-F",
+      "parent": "L",
+      "key": "k1116",
+      "created": [9,"F000000000001",3],
+      "revisions": {"$place":[20,"1AAAAAAAAAAAA",7]},
+      "values": {"at":{"name":"","depth":0,"points":[5,5]}}
+    }
+  ]
+}

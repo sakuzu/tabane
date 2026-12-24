@@ -1,0 +1,120 @@
+{
+  "description": "Points of a NaN: alone, among decimal values, and among values written from the first value of their row, each the one NaN of the format (7ff8000000000000)",
+  "input": {
+    "parent": "",
+    "stem": "V",
+    "columns": {"at":"shape","line":"shape"},
+    "rows": [
+      {
+        "id": "1AAAAAAAAAAAA-1",
+        "values": {"at":{"name":"","depth":0,"points":[{"$f64":"7ff8000000000000"},1.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-2",
+        "values": {"at":{"name":"","depth":0,"points":[2.5,{"$f64":"7ff8000000000000"}]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-3",
+        "values": {
+          "at": {
+            "name": "",
+            "depth": 0,
+            "points": [{"$f64":"7ff8000000000000"},{"$f64":"7ff8000000000000"}]
+          }
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-4",
+        "values": {
+          "line": {
+            "name": "",
+            "depth": 1,
+            "points": [
+              [0.3333333333333333,1],
+              [0.5833333333333333,{"$f64":"7ff8000000000000"}],
+              [0.8333333333333333,3]
+            ]
+          }
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-5",
+        "values": {
+          "line": {
+            "name": "",
+            "depth": 1,
+            "points": [
+              [0.3333333333333333,1],
+              [{"$f64":"7ff8000000000000"},2],
+              [0.8333333333333333,3]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "744fe74209e0d553afaad462ed3b34685b6b1b88fd7a1039338a4dff2bda2abb",
+      "rows": 5,
+      "partEnds": [9,154],
+      "content": "54424e420101059101050115294a5294a5294a0101010501050000035631310000000202617400000100000101010000420102011904c25fff800101010f04c25fff80046c696e65000001000100000001010203034341010101020ac5effaaaaaaaaaaaaaa00219190200001bc5effaaaaaaaaaaaaab87e805aaaaaaaaaaaab4012aaaaaaaaaaaa0002030101010008c44fff84b8019ff80000",
+      "stored": "54424e460200090900910191010054424e420101059101050115294a5294a5294a0101010501050000035631310000000202617400000100000101010000420102011904c25fff800101010f04c25fff80046c696e65000001000100000001010203034341010101020ac5effaaaaaaaaaaaaaa00219190200001bc5effaaaaaaaaaaaaab87e805aaaaaaaaaaaab4012aaaaaaaaaaaa0002030101010008c44fff84b8019ff80000",
+      "zstd": "54424e460200090901910186010054424e42010105910128b52ffd2091ed030082061925902bc3016b4d66c62e88fc98461b8e56bae293adadb2e4c0de38b372d8fedaed7cef2d930c2408b365b9141d002bab8161d3a02a5681ec7bcd54a18f27d0ff9060ac1c3289489ae0a72e07a7bd3b82fcc949caa32529490c46badd3f459acb628a08bb08006308b272a367233495c3b5426a71514b17850205"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-1",
+      "parent": "",
+      "key": "V1111",
+      "values": {"at":{"name":"","depth":0,"points":[{"$f64":"7ff8000000000000"},1.5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-2",
+      "parent": "",
+      "key": "V1112",
+      "values": {"at":{"name":"","depth":0,"points":[2.5,{"$f64":"7ff8000000000000"}]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-3",
+      "parent": "",
+      "key": "V1113",
+      "values": {
+        "at": {
+          "name": "",
+          "depth": 0,
+          "points": [{"$f64":"7ff8000000000000"},{"$f64":"7ff8000000000000"}]
+        }
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-4",
+      "parent": "",
+      "key": "V1114",
+      "values": {
+        "line": {
+          "name": "",
+          "depth": 1,
+          "points": [
+            [0.3333333333333333,1],
+            [0.5833333333333333,{"$f64":"7ff8000000000000"}],
+            [0.8333333333333333,3]
+          ]
+        }
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-5",
+      "parent": "",
+      "key": "V1115",
+      "values": {
+        "line": {
+          "name": "",
+          "depth": 1,
+          "points": [[0.3333333333333333,1],[{"$f64":"7ff8000000000000"},2],[0.8333333333333333,3]]
+        }
+      }
+    }
+  ]
+}

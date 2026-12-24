@@ -1,0 +1,263 @@
+{
+  "description": "Rows of no parent and of parents, cut into pages of 3 rows and into blocks of two pages: a parent that changes where a page ends, a parent that goes on over the end of a page, one that goes on over the end of a block, a parent of rows of xyz after rows of xy in one page, what created the rows and the revisions of cells over the rows of two parents, and the manifest, whose entries name a parent of two blocks in both",
+  "input": {
+    "parent": "",
+    "stem": "",
+    "columns": {"at":"shape"},
+    "targetRows": 3,
+    "targetBytes": 190,
+    "rows": [
+      {
+        "id": "1AAAAAAAAAAAA-1",
+        "parent": "",
+        "key": "U",
+        "created": [1,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[0,0.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-2",
+        "parent": "",
+        "key": "V",
+        "created": [1,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[1,1.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-3",
+        "parent": "",
+        "key": "W1",
+        "created": [1,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[2,2.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-4",
+        "parent": "a",
+        "key": "V",
+        "created": [1,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[3,3.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-5",
+        "parent": "a",
+        "key": "W1",
+        "created": [1,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[4,4.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-6",
+        "parent": "a",
+        "key": "W2",
+        "created": [2,"1AAAAAAAAAAAA",1],
+        "revisions": {"at":[3,"F000000000001",1]},
+        "values": {"at":{"name":"","depth":0,"points":[5,5.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-7",
+        "parent": "a",
+        "key": "W3",
+        "created": [2,"1AAAAAAAAAAAA",1],
+        "revisions": {"at":[3,"F000000000001",1]},
+        "values": {"at":{"name":"","depth":0,"points":[6,6.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-8",
+        "parent": "b",
+        "key": "V",
+        "created": [2,"1AAAAAAAAAAAA",1],
+        "revisions": {"at":[3,"F000000000001",1]},
+        "values": {"at":{"name":"","depth":0,"points":[7,7.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-9",
+        "parent": "b",
+        "key": "W1",
+        "created": [2,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[8,8.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-A",
+        "parent": "b",
+        "key": "W2",
+        "created": [2,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[9,9.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-B",
+        "parent": "b",
+        "key": "W3",
+        "created": [2,"1AAAAAAAAAAAA",1],
+        "values": {"at":{"name":"","depth":0,"points":[10,10.5]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-C",
+        "parent": "c",
+        "key": "V",
+        "created": [2,"1AAAAAAAAAAAA",1],
+        "dimensions": "xyz",
+        "values": {"at":{"name":"","depth":0,"points":[11,11.5,7]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-D",
+        "parent": "c",
+        "key": "W1",
+        "created": [2,"1AAAAAAAAAAAA",1],
+        "dimensions": "xyz",
+        "values": {"at":{"name":"","depth":0,"points":[12,12.5,7]}}
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "f60697514a2ca05e575c70bb9641fa0d35414ec5c02ffb0aa8af62e4e8ce0c75",
+      "rows": 6,
+      "partEnds": [10,77,167],
+      "content": "54424e4201020343035a030115294a5294a5294a010101030103000102313100015500015600025731010101000103000102617400000100000101014200070300010100010703050a0a000000030215294a5294a5294af000000000000001010104030103016101023131000156000257310002573201020100010202000101000102617400000100000101014200070303010100010703230a0a000102617401020000030101",
+      "stored": "54424e4603000a0a004343005a5a0054424e4201020343035a030115294a5294a5294a010101030103000102313100015500015600025731010101000103000102617400000100000101014200070300010100010703050a0a000000030215294a5294a5294af000000000000001010104030103016101023131000156000257310002573201020100010202000101000102617400000100000101014200070303010100010703230a0a000102617401020000030101",
+      "zstd": "54424e4603000a0a004343015a530054424e4201020343035a030115294a5294a5294a010101030103000102313100015500015600025731010101000103000102617400000100000101014200070300010100010703050a0a00000028b52ffd205a55020082c40e19c025c301ffff0307fddff75caf3e887f82516b7f8d049132c9df8d1b33b4b465c5bfbd21eb916f4e280e29ee7808f1756ff02f900e2031d211d804003e45bb19352a412e4007"
+    },
+    {
+      "digest": "f6a44a9430f234a12d1df9850f901ef67635309389a108073bd5d5c912ca2204",
+      "rows": 6,
+      "partEnds": [10,104,190],
+      "content": "54424e420102035e0356030215294a5294a5294af00000000000000101010703020101610102313200025733020162010231320001560002573101010200010300010261740000010000010101420007030601010001070481010a0a000102617401000100030101030115294a5294a5294a01010a0302020162010231320002573200025733010163010231320001560101020001030001026174000101000001010142000703090101000107049f010a0a000004010704c25fff800000",
+      "stored": "54424e4603000a0a005e5e0056560054424e420102035e0356030215294a5294a5294af00000000000000101010703020101610102313200025733020162010231320001560002573101010200010300010261740000010000010101420007030601010001070481010a0a000102617401000100030101030115294a5294a5294a01010a0302020162010231320002573200025733010163010231320001560101020001030001026174000101000001010142000703090101000107049f010a0a000004010704c25fff800000",
+      "zstd": "54424e4603000a0a015e550056560054424e420102035e035628b52ffd205e650200f204101ab0271d0cc390698134085c8c0a8b0f2868869bac1c376b5b26197f9c23b4029cf9c11d163f3999b4ce9b7dc5ca63e412ac1c546fdf3b3f9b9598c55849e805030402f859b85c4007030115294a5294a5294a01010a0302020162010231320002573200025733010163010231320001560101020001030001026174000101000001010142000703090101000107049f010a0a000004010704c25fff800000"
+    },
+    {
+      "digest": "623f64f031b6f2350fde368adb19e79fdd1ef8044f73b31f3bfb44909a6e17f9",
+      "rows": 1,
+      "partEnds": [8,70],
+      "content": "54424e420101013e010115294a5294a5294a01010d010101016301023133000257310101020001010001026174000101000001420001010c00010102bd010000010107000000",
+      "stored": "54424e4602000808003e3e0054424e420101013e010115294a5294a5294a01010d010101016301023133000257310101020001010001026174000101000001420001010c00010102bd010000010107000000",
+      "zstd": "54424e4602000808003e3e0054424e420101013e010115294a5294a5294a01010d010101016301023133000257310101020001010001026174000101000001420001010c00010102bd010000010107000000"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-1",
+      "parent": "",
+      "key": "U",
+      "created": [1,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[0,0.5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-2",
+      "parent": "",
+      "key": "V",
+      "created": [1,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[1,1.5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-3",
+      "parent": "",
+      "key": "W1",
+      "created": [1,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[2,2.5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-4",
+      "parent": "a",
+      "key": "V",
+      "created": [1,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[3,3.5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-5",
+      "parent": "a",
+      "key": "W1",
+      "created": [1,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[4,4.5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-6",
+      "parent": "a",
+      "key": "W2",
+      "created": [2,"1AAAAAAAAAAAA",1],
+      "revisions": {"at":[3,"F000000000001",1]},
+      "values": {"at":{"name":"","depth":0,"points":[5,5.5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-7",
+      "parent": "a",
+      "key": "W3",
+      "created": [2,"1AAAAAAAAAAAA",1],
+      "revisions": {"at":[3,"F000000000001",1]},
+      "values": {"at":{"name":"","depth":0,"points":[6,6.5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-8",
+      "parent": "b",
+      "key": "V",
+      "created": [2,"1AAAAAAAAAAAA",1],
+      "revisions": {"at":[3,"F000000000001",1]},
+      "values": {"at":{"name":"","depth":0,"points":[7,7.5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-9",
+      "parent": "b",
+      "key": "W1",
+      "created": [2,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[8,8.5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-A",
+      "parent": "b",
+      "key": "W2",
+      "created": [2,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[9,9.5,{"$f64":"7ff8000000000000"}]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-B",
+      "parent": "b",
+      "key": "W3",
+      "created": [2,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[10,10.5,{"$f64":"7ff8000000000000"}]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-C",
+      "parent": "c",
+      "key": "V",
+      "created": [2,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[11,11.5,7]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-D",
+      "parent": "c",
+      "key": "W1",
+      "created": [2,"1AAAAAAAAAAAA",1],
+      "values": {"at":{"name":"","depth":0,"points":[12,12.5,7]}}
+    }
+  ],
+  "manifest": {
+    "coordinateSystem": {"system":"plane"},
+    "entries": [
+      {
+        "digest": "f60697514a2ca05e575c70bb9641fa0d35414ec5c02ffb0aa8af62e4e8ce0c75",
+        "rowCount": 6,
+        "contentBytes": 167,
+        "extent": [[0,5],[0.5,5.5]],
+        "ids": [["1AAAAAAAAAAAA",1,6,6]],
+        "keyRange": {"parents":["","a"],"first":"U","last":"W2"}
+      },
+      {
+        "digest": "f6a44a9430f234a12d1df9850f901ef67635309389a108073bd5d5c912ca2204",
+        "rowCount": 6,
+        "contentBytes": 190,
+        "dimensions": "xyz",
+        "extent": [[6,11],[6.5,11.5],[7,7]],
+        "ids": [["1AAAAAAAAAAAA",7,12,6]],
+        "keyRange": {"parents":["a","b","c"],"first":"W3","last":"V"}
+      },
+      {
+        "digest": "623f64f031b6f2350fde368adb19e79fdd1ef8044f73b31f3bfb44909a6e17f9",
+        "rowCount": 1,
+        "contentBytes": 70,
+        "dimensions": "xyz",
+        "extent": [[12,12],[12.5,12.5],[7,7]],
+        "ids": [["1AAAAAAAAAAAA",13,13,1]],
+        "keyRange": {"parents":["c"],"first":"W1","last":"W1"}
+      }
+    ],
+    "content": "54424e4d070406626c6f636b73060307060c636f6e74656e74427974657303a7020664696765737405406636303639373531346132636130356535373563373062623936343166613064333534313465633563303266666230616138616636326534653863653063373506657874656e7406020602030003050602043fe00000000000000440160000000000000369647306010604050d31414141414141414141414141030103060306086b657952616e67650703056669727374050155046c6173740502573207706172656e74730602050005016108726f77436f756e74030607070c636f6e74656e74427974657303be02066469676573740540663661343461393433306632333461313264316466393835306639303165663637363335333039333839613130383037336264356435633931326361323230340a64696d656e73696f6e73050378797a06657874656e74060306020306030b060204401a0000000000000440270000000000000602030703070369647306010604050d314141414141414141414141410307030c0306086b657952616e6765070305666972737405025733046c61737405015607706172656e7473060305016105016205016308726f77436f756e74030607070c636f6e74656e744279746573038601066469676573740540363233663634663033316236663233353066646533363861646231396537396664643165663830343466373362333166336266623434393039613665313766390a64696d656e73696f6e73050378797a06657874656e7406030602030c030c06020440290000000000000440290000000000000602030703070369647306010604050d31414141414141414141414141030d030d0301086b657952616e6765070305666972737405025731046c6173740502573107706172656e7473060105016308726f77436f756e74030110636f6f7264696e61746553797374656d07010673797374656d0505706c616e6509706172746974696f6e0701047479706505056f7264657206746162616e650301",
+    "digest": "8eebdfd1c292a0f416aa6c98ea3bcaba32910f74539a4153b3b3db2d90ff8adb"
+  }
+}

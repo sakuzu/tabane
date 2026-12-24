@@ -1,0 +1,234 @@
+{
+  "description": "Columns as a user may name them (a type, a shape, two flags, a style, values of a struct column), two origins of ids, shapes of every depth and none, deleted rows, values of every kind, dense and sparse keys",
+  "input": {
+    "parent": "layer-1",
+    "stem": "a0V",
+    "columns": {
+      "type": "value",
+      "geometry": "shape",
+      "hidden": "flag",
+      "locked": "flag",
+      "style": "value",
+      "properties": "struct"
+    },
+    "rows": [
+      {
+        "id": "1AAAAAAAAAAAA-1",
+        "values": {
+          "type": "Point",
+          "geometry": {"name":"Point","depth":0,"points":[139.767125,35.681236]},
+          "properties": {"name":"駅","rank":1,"ratio":0.30000000000000004,"flag":true,"none":null},
+          "style": {"color":"#ff0000","width":2.5}
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-2",
+        "deleted": true,
+        "values": {
+          "type": "LineString",
+          "geometry": {
+            "name": "LineString",
+            "depth": 1,
+            "points": [
+              [0.30000000000000004,{"$f64":"8000000000000000"}],
+              [1e-300,123456789.123],
+              [-180,90]
+            ]
+          },
+          "properties": {
+            "name": "線",
+            "nested": {"z":"x","a":[1,2.5,{"b":null,"c":{"$f64":"8000000000000000"}}]},
+            "rank": -1152921504606847000,
+            "big": 9007199254740991
+          },
+          "style": {},
+          "hidden": true
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-3",
+        "values": {
+          "type": "Polygon",
+          "geometry": {
+            "name": "Polygon",
+            "depth": 2,
+            "points": [[[0,0],[10,0],[10,10],[0,10],[0,0]],[[2,2],[4,2],[4,4],[2,2]]]
+          },
+          "properties": {"name":"面","flag":false,"ratio":{"$f64":"8000000000000000"}},
+          "style": {"color":"#00ff00"},
+          "locked": true
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-4",
+        "values": {
+          "type": "MultiPoint",
+          "geometry": {"name":"MultiPoint","depth":1,"points":[[1.5,2.5],[3.25,4.125]]},
+          "properties": {"name":"駅"},
+          "style": {}
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-5",
+        "values": {
+          "type": "MultiLineString",
+          "geometry": {
+            "name": "MultiLineString",
+            "depth": 2,
+            "points": [[[0,0],[1,1]],[[2,2],[3,3],[4,5]]]
+          },
+          "properties": {"name":"線"},
+          "style": {},
+          "hidden": true,
+          "locked": true
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-6",
+        "values": {
+          "type": "MultiPolygon",
+          "geometry": {
+            "name": "MultiPolygon",
+            "depth": 3,
+            "points": [[[[0,0],[1,0],[1,1],[0,0]]],[[[5,5],[6,5],[6,6],[5,6],[5,5]]]]
+          },
+          "style": {"color":"#00ff00"}
+        }
+      },
+      {"id":"F000000000001-7","values":{"type":"Marker","properties":{"text":""},"style":{}}},
+      {
+        "id": "F000000000001-8",
+        "values": {
+          "type": "Mark",
+          "geometry": {"name":"Point","depth":0,"points":[139.7,35.6]},
+          "properties": {"radius":100},
+          "style": {}
+        }
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "5fc74a4c86a2fd75b50759329579f7a6853a9a610ac433a2c37eb78375757483",
+      "rows": 8,
+      "partEnds": [9,767],
+      "content": "54424e42010108f605080215294a5294a5294af000000000000001020101060207020108076c617965722d310005613056313100000102060867656f6d6574727900000605506f696e74000a4c696e65537472696e670107506f6c79676f6e020a4d756c7469506f696e74010f4d756c74694c696e65537472696e67020c4d756c7469506f6c79676f6e03010203040506000106030895b5a58501f598080794cf8322d4f509000001034341001dc5dffa666666666666e2f7e765d2cf1cbc06dc1fe0e1f70fe17c79ac80410101010302c0040c83eac8e99707f3ebbde99707020000000102020504000109000a004a00020200420900000a004a0200024200000102420201049602af0200030104842799190001020202030001050001010101050001010102000001020201010204050001090001004105010041000900000141050001004100000668696464656e0112066c6f636b656401140a70726f706572746965730309036269670101010708bfffffffffffff1f00000004666c616701020001030200000000046e616d6500050505050500000000000500010200010303e9a78503e7b79a03e99da2066e657374656401010106000001000126070201610603030104400400000000000007020162000163048000000000000000017a050178046e6f6e650101000100000000067261646975730101070702a4010000000472616e6b010200000704010104c05e1d80000005726174696f0102000104040013c5dffa666666666666e0f6ff4cccccccccccd00000047465787401010605000001000100057374796c6502010320070205636f6c6f7205072366663030303005776964746804400400000000000002070011070105636f6c6f7205072330306666303001020302020302020474797065020108070505506f696e740c050a4c696e65537472696e67090507506f6c79676f6e0c050a4d756c7469506f696e7411050f4d756c74694c696e65537472696e670e050c4d756c7469506f6c79676f6e0805064d61726b65720605044d61726b01020304050607080000",
+      "stored": "54424e460200090900f605f6050054424e42010108f605080215294a5294a5294af000000000000001020101060207020108076c617965722d310005613056313100000102060867656f6d6574727900000605506f696e74000a4c696e65537472696e670107506f6c79676f6e020a4d756c7469506f696e74010f4d756c74694c696e65537472696e67020c4d756c7469506f6c79676f6e03010203040506000106030895b5a58501f598080794cf8322d4f509000001034341001dc5dffa666666666666e2f7e765d2cf1cbc06dc1fe0e1f70fe17c79ac80410101010302c0040c83eac8e99707f3ebbde99707020000000102020504000109000a004a00020200420900000a004a0200024200000102420201049602af0200030104842799190001020202030001050001010101050001010102000001020201010204050001090001004105010041000900000141050001004100000668696464656e0112066c6f636b656401140a70726f706572746965730309036269670101010708bfffffffffffff1f00000004666c616701020001030200000000046e616d6500050505050500000000000500010200010303e9a78503e7b79a03e99da2066e657374656401010106000001000126070201610603030104400400000000000007020162000163048000000000000000017a050178046e6f6e650101000100000000067261646975730101070702a4010000000472616e6b010200000704010104c05e1d80000005726174696f0102000104040013c5dffa666666666666e0f6ff4cccccccccccd00000047465787401010605000001000100057374796c6502010320070205636f6c6f7205072366663030303005776964746804400400000000000002070011070105636f6c6f7205072330306666303001020302020302020474797065020108070505506f696e740c050a4c696e65537472696e67090507506f6c79676f6e0c050a4d756c7469506f696e7411050f4d756c74694c696e65537472696e670e050c4d756c7469506f6c79676f6e0805064d61726b65720605044d61726b01020304050607080000",
+      "zstd": "54424e460200090901f605ac040054424e42010108f60528b52ffd60f60115110076a06e4410b1241d208232e158c5ae2e3030a95c60592068e28a95cda303003f33f3a5c6ee5c8804a2086a6dfd6d007ac9e0e4530320dc26b125410ffa45d9e65a237bcbbd654a0161005d0058002e4e7438e4c0ddf6e4b040f0521313a90c39879911718172f086fb9cde8174e3d7c458483e9a692413a695c493b26b9b1064768d7c3cb34b2b59689bb629553449a2a0de06018950596b10069b345958a4ae51e1afb70c918f999807221f04940a229972a26130c03329125d28d0de9043fe86fc7dfaabfef7de4e55ef021a16587877d6108ae15d4342d46a4f88552de28f3df75bb5469953891833a2cc09058c17d0a351f73fe402c254e16643e7c6c6a3052461a06685c4d17931aa11d6f63c688c7f89e512591bbc7f9969d96bf952707927b7c935fa3578770e5ad7a8e0be0dff8be42cc90c76e070721b46e038980f27e7f55aaa58d9b3bbf5240b1b3ddb1e3b26a8f89f7499388f2bc96b6e7245db563e031e3615e13ea77f0b3799b2592470a905b01c0b5acf82762375952ba6f9d4e9abea91c35151a6e89ab0555555a35182b89b866927abf180bb4acc344beb85ff6c91f3d92a528cecd0b011e0f7b46b5adbda2e1d1268deff624a1629203002650ae5742c485e74e02e41980b066f19c15a6a1807cf9b91b4c507a5c874bd062fe1acd673918363993934c457c6ff130110085757deba61052d97ca52645204d13628e252c0e54114c70108d2c69a4c5100af3ae5225ba785f60932e4eeb4800e"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-1",
+      "parent": "layer-1",
+      "key": "a0V1111",
+      "values": {
+        "geometry": {"name":"Point","depth":0,"points":[139.767125,35.681236]},
+        "properties": {"flag":true,"name":"駅","none":null,"rank":1,"ratio":0.30000000000000004},
+        "style": {"color":"#ff0000","width":2.5},
+        "type": "Point"
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-2",
+      "parent": "layer-1",
+      "key": "a0V1112",
+      "deleted": true,
+      "values": {
+        "geometry": {
+          "name": "LineString",
+          "depth": 1,
+          "points": [
+            [0.30000000000000004,{"$f64":"8000000000000000"}],
+            [1e-300,123456789.123],
+            [-180,90]
+          ]
+        },
+        "hidden": true,
+        "properties": {
+          "big": 9007199254740991,
+          "name": "線",
+          "nested": {"a":[1,2.5,{"b":null,"c":{"$f64":"8000000000000000"}}],"z":"x"},
+          "rank": -1152921504606847000
+        },
+        "style": {},
+        "type": "LineString"
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-3",
+      "parent": "layer-1",
+      "key": "a0V1113",
+      "values": {
+        "geometry": {
+          "name": "Polygon",
+          "depth": 2,
+          "points": [[[0,0],[10,0],[10,10],[0,10],[0,0]],[[2,2],[4,2],[4,4],[2,2]]]
+        },
+        "locked": true,
+        "properties": {"flag":false,"name":"面","ratio":{"$f64":"8000000000000000"}},
+        "style": {"color":"#00ff00"},
+        "type": "Polygon"
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-4",
+      "parent": "layer-1",
+      "key": "a0V1114",
+      "values": {
+        "geometry": {"name":"MultiPoint","depth":1,"points":[[1.5,2.5],[3.25,4.125]]},
+        "properties": {"name":"駅"},
+        "style": {},
+        "type": "MultiPoint"
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-5",
+      "parent": "layer-1",
+      "key": "a0V1115",
+      "values": {
+        "geometry": {
+          "name": "MultiLineString",
+          "depth": 2,
+          "points": [[[0,0],[1,1]],[[2,2],[3,3],[4,5]]]
+        },
+        "hidden": true,
+        "locked": true,
+        "properties": {"name":"線"},
+        "style": {},
+        "type": "MultiLineString"
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-6",
+      "parent": "layer-1",
+      "key": "a0V1116",
+      "values": {
+        "geometry": {
+          "name": "MultiPolygon",
+          "depth": 3,
+          "points": [[[[0,0],[1,0],[1,1],[0,0]]],[[[5,5],[6,5],[6,6],[5,6],[5,5]]]]
+        },
+        "style": {"color":"#00ff00"},
+        "type": "MultiPolygon"
+      }
+    },
+    {
+      "id": "F000000000001-7",
+      "parent": "layer-1",
+      "key": "a0V1117",
+      "values": {"properties":{"text":""},"style":{},"type":"Marker"}
+    },
+    {
+      "id": "F000000000001-8",
+      "parent": "layer-1",
+      "key": "a0V1118",
+      "values": {
+        "geometry": {"name":"Point","depth":0,"points":[139.7,35.6]},
+        "properties": {"radius":100},
+        "style": {},
+        "type": "Mark"
+      }
+    }
+  ]
+}

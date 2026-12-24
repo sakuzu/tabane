@@ -1,0 +1,115 @@
+{
+  "description": "Points of a plane of two numbers of 3 decimal digits, shapes without a name, a value and a struct column (null in it is no value), and the manifest of a system the user names",
+  "input": {
+    "parent": "board",
+    "stem": "V",
+    "columns": {"at":"shape","label":"value","data":"struct"},
+    "rows": [
+      {
+        "id": "1AAAAAAAAAAAA-1",
+        "values": {
+          "at": {"name":"","depth":0,"points":[120.5,-64.25]},
+          "label": "p0",
+          "data": {"rank":0}
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-2",
+        "values": {
+          "at": {"name":"","depth":0,"points":[120.625,-65.25]},
+          "label": "p1",
+          "data": {"rank":1}
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-3",
+        "values": {
+          "at": {"name":"","depth":0,"points":[120.75,-66.25]},
+          "label": "p0",
+          "data": {"rank":2}
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-4",
+        "values": {
+          "at": {"name":"","depth":0,"points":[120.875,-67.25]},
+          "label": "p1",
+          "data": {"rank":3,"note":"x"}
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-5",
+        "values": {"at":{"name":"","depth":0,"points":[121,-68.25]},"label":"p0","data":null}
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "40d995814bfed05c7414dd095f53e3921c6fed1108649608a842b3e4e3428dd3",
+      "rows": 5,
+      "partEnds": [9,151],
+      "content": "54424e420101058e01050115294a5294a5294a01010105010505626f6172640003563131000000030261740000010000010101010142031f0bb4da0ebd01bd01bd01bd0100021f0ad964e401e401e401e4010004646174610302046e6f746501010305000001000101780472616e6b0007070707000400010203000000056c6162656c0201020405027030040502703101020102010000",
+      "stored": "54424e4602000909008e018e010054424e420101058e01050115294a5294a5294a01010105010505626f6172640003563131000000030261740000010000010101010142031f0bb4da0ebd01bd01bd01bd0100021f0ad964e401e401e401e4010004646174610302046e6f746501010305000001000101780472616e6b0007070707000400010203000000056c6162656c0201020405027030040502703101020102010000",
+      "zstd": "54424e4602000909018e017f0054424e420101058e0128b52ffd208eb5030062471921b0271db8289502c90298629b5c23ac089b2944ca018eab47224e48d8486e99520aadef7b1112c774df699874b0eddd4d554aa9229e8c92c2c6b39b063de9972d59aa23ec01485e3b04904620b9825bb72d7f6dd73a5c5994108368b4bd288c85615106c60500448977abb0c0e0b939084019"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-1",
+      "parent": "board",
+      "key": "V1111",
+      "values": {"at":{"name":"","depth":0,"points":[120.5,-64.25]},"data":{"rank":0},"label":"p0"}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-2",
+      "parent": "board",
+      "key": "V1112",
+      "values": {
+        "at": {"name":"","depth":0,"points":[120.625,-65.25]},
+        "data": {"rank":1},
+        "label": "p1"
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-3",
+      "parent": "board",
+      "key": "V1113",
+      "values": {
+        "at": {"name":"","depth":0,"points":[120.75,-66.25]},
+        "data": {"rank":2},
+        "label": "p0"
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-4",
+      "parent": "board",
+      "key": "V1114",
+      "values": {
+        "at": {"name":"","depth":0,"points":[120.875,-67.25]},
+        "data": {"note":"x","rank":3},
+        "label": "p1"
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-5",
+      "parent": "board",
+      "key": "V1115",
+      "values": {"at":{"name":"","depth":0,"points":[121,-68.25]},"label":"p0"}
+    }
+  ],
+  "manifest": {
+    "coordinateSystem": {"system":"plane"},
+    "entries": [
+      {
+        "digest": "40d995814bfed05c7414dd095f53e3921c6fed1108649608a842b3e4e3428dd3",
+        "rowCount": 5,
+        "contentBytes": 151,
+        "extent": [[120.5,121],[-68.25,-64.25]],
+        "ids": [["1AAAAAAAAAAAA",1,5,5]],
+        "keyRange": {"parents":["board"],"first":"V1111","last":"V1115"}
+      }
+    ],
+    "content": "54424e4d070406626c6f636b73060107060c636f6e74656e7442797465730397020664696765737405403430643939353831346266656430356337343134646430393566353365333932316336666564313130383634393630386138343262336534653334323864643306657874656e740602060204405e20000000000003b901060204c05110000000000004c0501000000000000369647306010604050d31414141414141414141414141030103050305086b657952616e6765070305666972737405055631313131046c6173740505563131313507706172656e747306010505626f61726408726f77436f756e74030510636f6f7264696e61746553797374656d07010673797374656d0505706c616e6509706172746974696f6e0701047479706505056f7264657206746162616e650301",
+    "digest": "bd4757d4726a875ec9a342167fc525092bdc59e4c9459eaf385c23ca2e302c68"
+  }
+}

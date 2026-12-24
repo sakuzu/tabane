@@ -1,0 +1,132 @@
+{
+  "description": "The extents of the values of a key of a named column: rows whose value is an object that holds the key, each in the extent of the value of the key (null and an object among them), and rows whose value is an object without the key, or is not an object, in the one extent, of xym",
+  "input": {
+    "parent": "L",
+    "stem": "V",
+    "columns": {"at":"shape","frame":"value"},
+    "rows": [
+      {
+        "id": "1AAAAAAAAAAAA-1",
+        "dimensions": "xym",
+        "values": {"at":{"name":"","depth":0,"points":[1,2,100]},"frame":{"m":"time","unit":"s"}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-2",
+        "dimensions": "xym",
+        "values": {"at":{"name":"","depth":0,"points":[3,4,5]},"frame":{"m":"distance","unit":"m"}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-3",
+        "dimensions": "xym",
+        "values": {
+          "at": {"name":"","depth":0,"points":[5,6,200]},
+          "frame": {"m":"time","unit":"s","note":"x"}
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-4",
+        "dimensions": "xym",
+        "values": {"at":{"name":"","depth":0,"points":[7,8,9]},"frame":{"m":null}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-5",
+        "dimensions": "xym",
+        "values": {"at":{"name":"","depth":0,"points":[9,10,11]},"frame":{"m":{"name":"step"}}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-6",
+        "values": {"at":{"name":"","depth":0,"points":[-5,-6]},"frame":{"unit":"s"}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-7",
+        "values": {"at":{"name":"","depth":0,"points":[-7,-8]},"frame":"none"}
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "4b37c42cd40d031dd1116317a478739cf0490c400cd6ebc0124ee3221dcf0c99",
+      "rows": 7,
+      "partEnds": [9,220],
+      "content": "54424e42010107d301070115294a5294a5294a010101070107014c00035631310000000202617400020100000101010101010142007f0701020202024e4200007f070202020202504200001f09a401df018303ff020204c25fff80056672616d65020107120702016d050474696d6504756e6974050173160702016d050864697374616e636504756e697405016d1a0703016d050474696d65046e6f746505017804756e6974050173050701016d00110701016d0701046e616d650504737465700a070104756e69740501730605046e6f6e65010203040506070000",
+      "stored": "54424e460200090900d301d3010054424e42010107d301070115294a5294a5294a010101070107014c00035631310000000202617400020100000101010101010142007f0701020202024e4200007f070202020202504200001f09a401df018303ff020204c25fff80056672616d65020107120702016d050474696d6504756e6974050173160702016d050864697374616e636504756e697405016d1a0703016d050474696d65046e6f746505017804756e6974050173050701016d00110701016d0701046e616d650504737465700a070104756e69740501730605046e6f6e65010203040506070000",
+      "zstd": "54424e460200090901d301b0010054424e42010107d30128b52ffd20d33d0500f289232ba035e9ffe7aa19c089c3094e7ff2dff9fb9d251776b6ecfac8eede2a55b4f40341291e5bb392c8bd654a01f632ca56de41093265be878b8b1353f71a645f84dfbf2a707551826b198f025b9ca24a61315d630403987b5164fa9e9bd8a77b0dc0a203d5048165568be009373034ec07924bd9cf2333f34bf9b9fd746c99b61d47b2ecf87eff43cd4141046a14df08008ca295124c55c43455884ee261f320601707f004"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-1",
+      "parent": "L",
+      "key": "V1111",
+      "values": {"at":{"name":"","depth":0,"points":[1,2,100]},"frame":{"m":"time","unit":"s"}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-2",
+      "parent": "L",
+      "key": "V1112",
+      "values": {"at":{"name":"","depth":0,"points":[3,4,5]},"frame":{"m":"distance","unit":"m"}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-3",
+      "parent": "L",
+      "key": "V1113",
+      "values": {
+        "at": {"name":"","depth":0,"points":[5,6,200]},
+        "frame": {"m":"time","note":"x","unit":"s"}
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-4",
+      "parent": "L",
+      "key": "V1114",
+      "values": {"at":{"name":"","depth":0,"points":[7,8,9]},"frame":{"m":null}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-5",
+      "parent": "L",
+      "key": "V1115",
+      "values": {"at":{"name":"","depth":0,"points":[9,10,11]},"frame":{"m":{"name":"step"}}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-6",
+      "parent": "L",
+      "key": "V1116",
+      "values": {
+        "at": {"name":"","depth":0,"points":[-5,-6,{"$f64":"7ff8000000000000"}]},
+        "frame": {"unit":"s"}
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-7",
+      "parent": "L",
+      "key": "V1117",
+      "values": {
+        "at": {"name":"","depth":0,"points":[-7,-8,{"$f64":"7ff8000000000000"}]},
+        "frame": "none"
+      }
+    }
+  ],
+  "manifest": {
+    "coordinateSystem": {"system":"plane"},
+    "namedColumn": {"name":"frame","key":"m"},
+    "entries": [
+      {
+        "digest": "4b37c42cd40d031dd1116317a478739cf0490c400cd6ebc0124ee3221dcf0c99",
+        "rowCount": 7,
+        "contentBytes": 220,
+        "dimensions": "xym",
+        "extent": [[-7,-5],[-8,-6],null],
+        "extents": [
+          {"value":"time","extent":[[1,5],[2,6],[100,200]]},
+          {"value":"distance","extent":[[3,3],[4,4],[5,5]]},
+          {"value":null,"extent":[[7,7],[8,8],[9,9]]},
+          {"value":{"name":"step"},"extent":[[9,9],[10,10],[11,11]]}
+        ],
+        "ids": [["1AAAAAAAAAAAA",1,7,7]],
+        "keyRange": {"parents":["L"],"first":"V1111","last":"V1117"}
+      }
+    ],
+    "content": "54424e4d070406626c6f636b73060107080c636f6e74656e744279746573039c03066469676573740540346233376334326364343064303331646431313136333137613437383733396366303439306334303063643665626330313234656533323231646366306339390a64696d656e73696f6e73050378796d06657874656e7406030602034703450602034803460007657874656e74730604070206657874656e740603060203010305060203020306060203a4010388030576616c7565050474696d65070206657874656e7406030602030303030602030403040602030503050576616c7565050864697374616e6365070206657874656e7406030602030703070602030803080602030903090576616c756500070206657874656e7406030602030903090602030a030a0602030b030b0576616c75650701046e616d650504737465700369647306010604050d31414141414141414141414141030103070307086b657952616e6765070305666972737405055631313131046c6173740505563131313707706172656e7473060105014c08726f77436f756e74030710636f6f7264696e61746553797374656d07010673797374656d0505706c616e6509706172746974696f6e0701047479706505056f7264657206746162616e650301",
+    "digest": "5e5832b4090488ac7aed4acfbb61cd15098be1237c0465d61299a68e8df635cb"
+  }
+}

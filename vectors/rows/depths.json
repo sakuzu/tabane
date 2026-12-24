@@ -1,0 +1,110 @@
+{
+  "description": "Shapes of the depths 0 to 3, named and without a name, one name at two depths, empty lists, a list that does not end at its first point, and rows without a shape (null in a shape column is no value, null in a value column the value null)",
+  "input": {
+    "parent": "L",
+    "stem": "k",
+    "columns": {"shape":"shape","kind":"value"},
+    "rows": [
+      {"id":"1AAAAAAAAAAAA-1","values":{"shape":{"name":"dot","depth":0,"points":[1,2]},"kind":1}},
+      {
+        "id": "1AAAAAAAAAAAA-2",
+        "values": {"shape":{"name":"path","depth":1,"points":[[0,0],[1,1],[2,0]]}}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-3",
+        "values": {
+          "shape": {
+            "name": "area",
+            "depth": 2,
+            "points": [[[0,0],[4,0],[4,4],[0,4]],[[1,1],[2,1],[2,2],[1,1]]]
+          }
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-4",
+        "values": {
+          "shape": {
+            "name": "areas",
+            "depth": 3,
+            "points": [[[[0,0],[1,0],[1,1],[0,1],[0,0]]],[[[5,5],[7,5],[7,7],[5,7],[5,5]],[]],[]]
+          }
+        }
+      },
+      {"id":"1AAAAAAAAAAAA-5","values":{"kind":2}},
+      {"id":"1AAAAAAAAAAAA-6","values":{"shape":{"name":"path","depth":2,"points":[[[3,3]],[]]}}},
+      {"id":"1AAAAAAAAAAAA-7","values":{"shape":{"name":"","depth":1,"points":[]}}},
+      {"id":"1AAAAAAAAAAAA-8","values":{"shape":{"name":"dot","depth":0,"points":[-1.5,2.25]}}},
+      {"id":"1AAAAAAAAAAAA-9"},
+      {"id":"1AAAAAAAAAAAA-A","values":{"shape":null,"kind":null}}
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "f4468704897527b58a451eb90a8b210155a79f4a0f7cdee5e8e36525446eb4a2",
+      "rows": 10,
+      "partEnds": [9,227],
+      "content": "54424e4201010ada010a0115294a5294a5294a0101010a010a014c00036b313100000002046b696e6402010302030102030201000100000002000000000305736861706500000603646f740004706174680104617265610205617265617303047061746802000101020304000506010000420103020a59000203038803190001030001030001010300014100000102020404000108000400440101004108000004004300014100000103030102000305050000010a000100410005020042000a0000010041050002004200000102020100000101030103000001000001000000000000",
+      "stored": "54424e460200090900da01da010054424e4201010ada010a0115294a5294a5294a0101010a010a014c00036b313100000002046b696e6402010302030102030201000100000002000000000305736861706500000603646f740004706174680104617265610205617265617303047061746802000101020304000506010000420103020a59000203038803190001030001030001010300014100000102020404000108000400440101004108000004004300014100000103030102000305050000010a000100410005020042000a0000010041050002004200000102020100000101030103000001000001000000000000",
+      "zstd": "54424e460200090901da019d010054424e4201010ada0128b52ffd20daa50400224b1e207049930efc3b76fafe239ab4511bb03e1ae56be457db7dd665488b46b6dc3205ffcfcb92cf919a9f4636b49a273e42ddd80a7c5fa8c981ef82df99f1557940175adb2059893c09f4d5c8ad0fb2b528ac237358ce7d48504afce22ce641fde7b41a6ba5290807cdd97f1c4d2760622299180d0c058901c01409003ac1028ee04b70f99c51099bee9ccdc648d9475c6719"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-1",
+      "parent": "L",
+      "key": "k1111",
+      "values": {"kind":1,"shape":{"name":"dot","depth":0,"points":[1,2]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-2",
+      "parent": "L",
+      "key": "k1112",
+      "values": {"shape":{"name":"path","depth":1,"points":[[0,0],[1,1],[2,0]]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-3",
+      "parent": "L",
+      "key": "k1113",
+      "values": {
+        "shape": {
+          "name": "area",
+          "depth": 2,
+          "points": [[[0,0],[4,0],[4,4],[0,4]],[[1,1],[2,1],[2,2],[1,1]]]
+        }
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-4",
+      "parent": "L",
+      "key": "k1114",
+      "values": {
+        "shape": {
+          "name": "areas",
+          "depth": 3,
+          "points": [[[[0,0],[1,0],[1,1],[0,1],[0,0]]],[[[5,5],[7,5],[7,7],[5,7],[5,5]],[]],[]]
+        }
+      }
+    },
+    {"id":"1AAAAAAAAAAAA-5","parent":"L","key":"k1115","values":{"kind":2}},
+    {
+      "id": "1AAAAAAAAAAAA-6",
+      "parent": "L",
+      "key": "k1116",
+      "values": {"shape":{"name":"path","depth":2,"points":[[[3,3]],[]]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-7",
+      "parent": "L",
+      "key": "k1117",
+      "values": {"shape":{"name":"","depth":1,"points":[]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-8",
+      "parent": "L",
+      "key": "k1118",
+      "values": {"shape":{"name":"dot","depth":0,"points":[-1.5,2.25]}}
+    },
+    {"id":"1AAAAAAAAAAAA-9","parent":"L","key":"k1119","values":{}},
+    {"id":"1AAAAAAAAAAAA-A","parent":"L","key":"k111A","values":{"kind":null}}
+  ]
+}

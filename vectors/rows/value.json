@@ -1,0 +1,54 @@
+{
+  "description": "The two forms of a value column: one value every row holds (written once), and values of every row, of several kinds, null among them, with rows of no value",
+  "input": {
+    "parent": "L",
+    "stem": "V",
+    "columns": {"style":"value","value":"value"},
+    "rows": [
+      {"id":"1AAAAAAAAAAAA-9C","values":{"style":{},"value":{"color":"#ff0000","width":2.5}}},
+      {"id":"1AAAAAAAAAAAA-9D","values":{"style":{},"value":null}},
+      {"id":"1AAAAAAAAAAAA-9E","values":{"style":{}}},
+      {"id":"1AAAAAAAAAAAA-9F","values":{"style":{},"value":{"$date":"2026-10-24"}}},
+      {"id":"1AAAAAAAAAAAA-9G","values":{"style":{},"value":{"color":"#ff0000","width":2.5}}},
+      {"id":"1AAAAAAAAAAAA-9H","values":{"style":{},"value":[1,"a",{"$f64":"8000000000000000"}]}}
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "0956c58a15427eba1a28283c06c0baaae7e1ca82799b9dbbdd5182259935b125",
+      "rows": 6,
+      "partEnds": [8,122],
+      "content": "54424e4201010672060115294a5294a5294a0101ac02060106014c000356313100000002057374796c650200010207000576616c756502010420070205636f6c6f72050723666630303030057769647468044004000000000000010004088ec40210060303010501610480000000000000000102000301040000",
+      "stored": "54424e46020008080072720054424e4201010672060115294a5294a5294a0101ac02060106014c000356313100000002057374796c650200010207000576616c756502010420070205636f6c6f72050723666630303030057769647468044004000000000000010004088ec40210060303010501610480000000000000000102000301040000",
+      "zstd": "54424e46020008080072720054424e4201010672060115294a5294a5294a0101ac02060106014c000356313100000002057374796c650200010207000576616c756502010420070205636f6c6f72050723666630303030057769647468044004000000000000010004088ec40210060303010501610480000000000000000102000301040000"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-9C",
+      "parent": "L",
+      "key": "V1111",
+      "values": {"style":{},"value":{"color":"#ff0000","width":2.5}}
+    },
+    {"id":"1AAAAAAAAAAAA-9D","parent":"L","key":"V1112","values":{"style":{},"value":null}},
+    {"id":"1AAAAAAAAAAAA-9E","parent":"L","key":"V1113","values":{"style":{}}},
+    {
+      "id": "1AAAAAAAAAAAA-9F",
+      "parent": "L",
+      "key": "V1114",
+      "values": {"style":{},"value":{"$date":"2026-10-24"}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-9G",
+      "parent": "L",
+      "key": "V1115",
+      "values": {"style":{},"value":{"color":"#ff0000","width":2.5}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-9H",
+      "parent": "L",
+      "key": "V1116",
+      "values": {"style":{},"value":[1,"a",{"$f64":"8000000000000000"}]}
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "description": "The extents of the values of a named column, without a key: rows of a plane that hold no value of it in the one extent, rows of z measured from two things each in the extent of their value (a string and an object), rows that hold null in it in the extent of null, a value whose rows have no point (its extent null), and an entry of xyz whose extent holds no z",
+  "input": {
+    "parent": "L",
+    "stem": "V",
+    "columns": {"at":"shape","from":"value"},
+    "rows": [
+      {"id":"1AAAAAAAAAAAA-1","values":{"at":{"name":"","depth":0,"points":[1,2]}}},
+      {
+        "id": "1AAAAAAAAAAAA-2",
+        "dimensions": "xyz",
+        "values": {"at":{"name":"","depth":0,"points":[3,4,10.5]},"from":"ground"}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-3",
+        "dimensions": "xyz",
+        "values": {
+          "at": {"name":"","depth":1,"points":[[5,6,120],[7,8,130]]},
+          "from": {"datum":"T.P.","epoch":2011}
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-4",
+        "dimensions": "xyz",
+        "values": {"at":{"name":"","depth":0,"points":[-1,-2,11.25]},"from":"ground"}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-5",
+        "dimensions": "xyz",
+        "values": {"at":{"name":"","depth":0,"points":[9,9,1]},"from":null}
+      },
+      {"id":"1AAAAAAAAAAAA-6","values":{"from":"sea"}},
+      {"id":"1AAAAAAAAAAAA-7","values":{"at":{"name":"","depth":0,"points":[0.5,0.25]}}}
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "4950b15333c8a03ae44b15a1557228d20cf4bae8e39aca340f05aa836cde08be",
+      "rows": 7,
+      "partEnds": [9,168],
+      "content": "54424e420101079f01070115294a5294a5294a010101070107014c000356313100000002026174000102000000010101020101000142011f070a1468a401d50100021f0a88038803d8098c11eb0d00020e069a108b01c11004c25fff800102000102050202060203b8010a0000000466726f6d02010408050667726f756e6417070205646174756d0504542e502e0565706f6368039b1f0100050503736561000102010304000000",
+      "stored": "54424e4602000909009f019f010054424e420101079f01070115294a5294a5294a010101070107014c000356313100000002026174000102000000010101020101000142011f070a1468a401d50100021f0a88038803d8098c11eb0d00020e069a108b01c11004c25fff800102000102050202060203b8010a0000000466726f6d02010408050667726f756e6417070205646174756d0504542e502e0565706f6368039b1f0100050503736561000102010304000000",
+      "zstd": "54424e4602000909019f019d010054424e420101079f0128b52ffd209fa50400f209242a806b3a3382bc4cfa90980f311885f2a5bb9d01da454462b6f7bb0807d9fc0f7e488b886b8cddf6de32a5b6a7fcde1a479194fa9546768f6fc2d14b713126f5c450dbe8d6c326113f302251c0fc7a1f0899b6a777e44abb74ef7d65e4f84cca730b9591066b8188700984e428c7a95a1ff44d57986a75c4fdef7fdb7b87daae6d0c6b48275e5fff671607b3c82cc36b00"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-1",
+      "parent": "L",
+      "key": "V1111",
+      "values": {"at":{"name":"","depth":0,"points":[1,2,{"$f64":"7ff8000000000000"}]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-2",
+      "parent": "L",
+      "key": "V1112",
+      "values": {"at":{"name":"","depth":0,"points":[3,4,10.5]},"from":"ground"}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-3",
+      "parent": "L",
+      "key": "V1113",
+      "values": {
+        "at": {"name":"","depth":1,"points":[[5,6,120],[7,8,130]]},
+        "from": {"datum":"T.P.","epoch":2011}
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-4",
+      "parent": "L",
+      "key": "V1114",
+      "values": {"at":{"name":"","depth":0,"points":[-1,-2,11.25]},"from":"ground"}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-5",
+      "parent": "L",
+      "key": "V1115",
+      "values": {"at":{"name":"","depth":0,"points":[9,9,1]},"from":null}
+    },
+    {"id":"1AAAAAAAAAAAA-6","parent":"L","key":"V1116","values":{"from":"sea"}},
+    {
+      "id": "1AAAAAAAAAAAA-7",
+      "parent": "L",
+      "key": "V1117",
+      "values": {"at":{"name":"","depth":0,"points":[0.5,0.25,{"$f64":"7ff8000000000000"}]}}
+    }
+  ],
+  "manifest": {
+    "coordinateSystem": {"system":"plane"},
+    "namedColumn": {"name":"from"},
+    "entries": [
+      {
+        "digest": "4950b15333c8a03ae44b15a1557228d20cf4bae8e39aca340f05aa836cde08be",
+        "rowCount": 7,
+        "contentBytes": 168,
+        "dimensions": "xyz",
+        "extent": [[0.5,1],[0.25,2],null],
+        "extents": [
+          {"value":"ground","extent":[[-1,3],[-2,4],[10.5,11.25]]},
+          {"value":{"datum":"T.P.","epoch":2011},"extent":[[5,7],[6,8],[120,130]]},
+          {"value":null,"extent":[[9,9],[9,9],[1,1]]},
+          {"value":"sea","extent":null}
+        ],
+        "ids": [["1AAAAAAAAAAAA",1,7,7]],
+        "keyRange": {"parents":["L"],"first":"V1111","last":"V1117"}
+      }
+    ],
+    "content": "54424e4d070406626c6f636b73060107080c636f6e74656e74427974657303a802066469676573740540343935306231353333336338613033616534346231356131353537323238643230636634626165386533396163613334306630356161383336636465303862650a64696d656e73696f6e73050378797a06657874656e7406030602043fe000000000000003010602043fd000000000000003020007657874656e74730604070206657874656e74060306020341030306020342030406020440250000000000000440268000000000000576616c7565050667726f756e64070206657874656e740603060203050307060203060308060203b8010382020576616c7565070205646174756d0504542e502e0565706f6368039b1f070206657874656e7406030602030903090602030903090602030103010576616c756500070206657874656e74000576616c756505037365610369647306010604050d31414141414141414141414141030103070307086b657952616e6765070305666972737405055631313131046c6173740505563131313707706172656e7473060105014c08726f77436f756e74030710636f6f7264696e61746553797374656d07010673797374656d0505706c616e6509706172746974696f6e0701047479706505056f7264657206746162616e650301",
+    "digest": "e958b3457a3003077a9f17c6c4b9fb7cbe155d9cf649efbd83090d3f94517836"
+  }
+}

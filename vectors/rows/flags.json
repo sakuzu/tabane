@@ -1,0 +1,121 @@
+{
+  "description": "Deleted rows and two flag columns, alone and together; a flag column no row has, a flag given false and a flag given null write nothing",
+  "input": {
+    "parent": "L",
+    "stem": "V",
+    "columns": {"at":"shape","hidden":"flag","locked":"flag","marked":"flag"},
+    "rows": [
+      {
+        "id": "1AAAAAAAAAAAA-1J",
+        "values": {
+          "at": {"name":"","depth":0,"points":[0,{"$f64":"8000000000000000"}]},
+          "hidden": true
+        }
+      },
+      {
+        "id": "1AAAAAAAAAAAA-1K",
+        "deleted": true,
+        "values": {"at":{"name":"","depth":0,"points":[1,-1]}}
+      },
+      {"id":"1AAAAAAAAAAAA-1M","values":{"at":{"name":"","depth":0,"points":[2,-2]},"locked":true}},
+      {"id":"1AAAAAAAAAAAA-1N","values":{"at":{"name":"","depth":0,"points":[3,-3]},"hidden":true}},
+      {"id":"1AAAAAAAAAAAA-1P","values":{"at":{"name":"","depth":0,"points":[4,-4]}}},
+      {
+        "id": "1AAAAAAAAAAAA-1Q",
+        "deleted": true,
+        "values": {"at":{"name":"","depth":0,"points":[5,-5]}}
+      },
+      {"id":"1AAAAAAAAAAAA-1R","values":{"at":{"name":"","depth":0,"points":[6,-6]},"hidden":true}},
+      {"id":"1AAAAAAAAAAAA-1S","values":{"at":{"name":"","depth":0,"points":[7,-7]},"locked":true}},
+      {
+        "id": "1AAAAAAAAAAAA-1T",
+        "values": {"at":{"name":"","depth":0,"points":[8,-8]},"hidden":null,"marked":null}
+      },
+      {
+        "id": "1AAAAAAAAAAAA-1V",
+        "deleted": true,
+        "values": {
+          "at": {"name":"","depth":0,"points":[9,-9]},
+          "hidden": false,
+          "locked": false,
+          "marked": false
+        }
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "30f84fac4741fb6b67531794d3f541198bc99b2d4c5c3431d48392b8f55860f7",
+      "rows": 10,
+      "partEnds": [8,109],
+      "content": "54424e4201010a650a0115294a5294a5294a0101320a010a014c00035631310000012202030261740000010000010101010101010101014200ff030a000101010101010101010000fe030941414141414141414102c0040668696464656e014900066c6f636b65640184000000",
+      "stored": "54424e46020008080065650054424e4201010a650a0115294a5294a5294a0101320a010a014c00035631310000012202030261740000010000010101010101010101014200ff030a000101010101010101010000fe030941414141414141414102c0040668696464656e014900066c6f636b65640184000000",
+      "zstd": "54424e460200080801655f0054424e4201010a6528b52ffd2065b50200a4040a0115294a5294a5294a0101320a010a014c00035631310000012202030261740000010000014200ff030a0000fe03094102c0040668696464656e014900066c6f636b6564018400000003003852666eed023c01"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-1J",
+      "parent": "L",
+      "key": "V1111",
+      "values": {"at":{"name":"","depth":0,"points":[0,{"$f64":"8000000000000000"}]},"hidden":true}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-1K",
+      "parent": "L",
+      "key": "V1112",
+      "deleted": true,
+      "values": {"at":{"name":"","depth":0,"points":[1,-1]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-1M",
+      "parent": "L",
+      "key": "V1113",
+      "values": {"at":{"name":"","depth":0,"points":[2,-2]},"locked":true}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-1N",
+      "parent": "L",
+      "key": "V1114",
+      "values": {"at":{"name":"","depth":0,"points":[3,-3]},"hidden":true}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-1P",
+      "parent": "L",
+      "key": "V1115",
+      "values": {"at":{"name":"","depth":0,"points":[4,-4]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-1Q",
+      "parent": "L",
+      "key": "V1116",
+      "deleted": true,
+      "values": {"at":{"name":"","depth":0,"points":[5,-5]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-1R",
+      "parent": "L",
+      "key": "V1117",
+      "values": {"at":{"name":"","depth":0,"points":[6,-6]},"hidden":true}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-1S",
+      "parent": "L",
+      "key": "V1118",
+      "values": {"at":{"name":"","depth":0,"points":[7,-7]},"locked":true}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-1T",
+      "parent": "L",
+      "key": "V1119",
+      "values": {"at":{"name":"","depth":0,"points":[8,-8]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-1V",
+      "parent": "L",
+      "key": "V111A",
+      "deleted": true,
+      "values": {"at":{"name":"","depth":0,"points":[9,-9]}}
+    }
+  ]
+}

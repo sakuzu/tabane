@@ -1,0 +1,343 @@
+{
+  "format": "tabane/1",
+  "values": [
+    {"name":"null","value":null,"hex":"00"},
+    {"name":"false","value":false,"hex":"01"},
+    {"name":"true","value":true,"hex":"02"},
+    {"name":"zero","value":0,"hex":"0300"},
+    {"name":"one","value":1,"hex":"0301"},
+    {"name":"minus one","value":-1,"hex":"0341"},
+    {"name":"the largest integer of one byte","value":63,"hex":"033f"},
+    {"name":"the smallest integer of two bytes","value":64,"hex":"038001"},
+    {"name":"minus 64","value":-64,"hex":"03c001"},
+    {"name":"the largest safe integer","value":9007199254740991,"hex":"03bfffffffffffff1f"},
+    {"name":"the smallest safe integer","value":-9007199254740991,"hex":"03ffffffffffffff1f"},
+    {
+      "name": "two to the 53rd, a float64",
+      "value": {"$number":"9007199254740992"},
+      "hex": "044340000000000000"
+    },
+    {"name":"a half","value":0.5,"hex":"043fe0000000000000"},
+    {"name":"minus zero, a float64","f64":"8000000000000000","hex":"048000000000000000"},
+    {"name":"a coordinate","value":139.767123456789,"hex":"044061788c467ddce7"},
+    {"name":"NaN","value":{"$number":"NaN"},"hex":"047ff8000000000000"},
+    {"name":"the positive infinity","value":{"$number":"Infinity"},"hex":"047ff0000000000000"},
+    {"name":"the negative infinity","value":{"$number":"-Infinity"},"hex":"04fff0000000000000"},
+    {
+      "name": "an object whose one key names a number JSON cannot write",
+      "value": {"$object":{"$number":"NaN"}},
+      "hex": "070107246e756d62657205034e614e"
+    },
+    {"name":"the empty string","value":"","hex":"0500"},
+    {"name":"a string","value":"a","hex":"050161"},
+    {"name":"a string of two kanji","value":"日本","hex":"0506e697a5e69cac"},
+    {"name":"a string of a supplementary character","value":"😀","hex":"0504f09f9880"},
+    {"name":"a string that starts with a byte order mark","value":"﻿a","hex":"0504efbbbf61"},
+    {"name":"the empty array","value":[],"hex":"0600"},
+    {"name":"an array","value":[1,"a",null],"hex":"0603030105016100"},
+    {"name":"the empty object","value":{},"hex":"0700"},
+    {
+      "name": "an object, keys in the order of their bytes",
+      "value": {"b":1,"a":2,"aa":3},
+      "hex": "070301610302026161030301620301"
+    },
+    {
+      "name": "keys above the surrogates in UTF-8 order",
+      "value": {"😀":2,"":1},
+      "hex": "070203ee8080030104f09f98800302"
+    },
+    {"name":"the first day","value":{"$date":"1970-01-01"},"hex":"0800"},
+    {"name":"a date","value":{"$date":"2026-10-16"},"hex":"0886c402"},
+    {"name":"a date before 1970","value":{"$date":"1868-10-23"},"hex":"08dfc104"},
+    {"name":"a date of a year before 0","value":{"$date":"-000044-03-15"},"hex":"08e5e459"},
+    {
+      "name": "an instant without an offset",
+      "value": {"$datetime":"2026-10-16T00:30:00Z"},
+      "hex": "0988c08bad0d0000"
+    },
+    {
+      "name": "the same instant with an offset",
+      "value": {"$datetime":"2026-10-16T09:30:00+09:00"},
+      "hex": "0988c08bad0d00019c08"
+    },
+    {
+      "name": "an instant with an offset of 0",
+      "value": {"$datetime":"2026-10-16T00:30:00+00:00"},
+      "hex": "0988c08bad0d000100"
+    },
+    {
+      "name": "an instant with milliseconds",
+      "value": {"$datetime":"2026-10-16T00:30:00.123Z"},
+      "hex": "0988c08bad0dc0a9d33a00"
+    },
+    {
+      "name": "an instant with microseconds",
+      "value": {"$datetime":"2026-10-16T00:30:00.123456-03:30"},
+      "hex": "0980858dad0d8094ef3a01d203"
+    },
+    {
+      "name": "an instant before 1970",
+      "value": {"$datetime":"1969-12-31T23:59:59.999999Z"},
+      "hex": "0941988cebdc0300"
+    },
+    {
+      "name": "an instant with nanoseconds",
+      "value": {"$datetime":"2026-10-16T00:30:00.123456789Z"},
+      "hex": "0988c08bad0d959aef3a00"
+    },
+    {
+      "name": "a local date-time",
+      "value": {"$datetime":"2026-10-16T09:30:00"},
+      "hex": "0998ba8fad0d0002"
+    },
+    {
+      "name": "a local date-time with a fraction",
+      "value": {"$datetime":"2026-10-16T09:30:00.5"},
+      "hex": "0998ba8fad0d80cab5ee0102"
+    },
+    {
+      "name": "the first date-time",
+      "value": {"$datetime":"-290308-12-21T19:59:05.224192Z"},
+      "hex": "09f7eb82bdef980480ccf36a00"
+    },
+    {
+      "name": "the last date-time",
+      "value": {"$datetime":"+294247-01-10T04:00:54.775807999Z"},
+      "hex": "09b6eb82bdef9804ffc7f7f10200"
+    },
+    {"name":"the first day of a date","value":{"$date":"-5877641-06-23"},"hex":"08c080808010"},
+    {"name":"the last day of a date","value":{"$date":"+5881580-07-11"},"hex":"08bfffffff0f"},
+    {"name":"minus zero","value":{"$number":"-0"},"hex":"048000000000000000"},
+    {
+      "name": "two to the 60th, a float64",
+      "value": {"$number":"1152921504606847000"},
+      "hex": "0443b0000000000000"
+    },
+    {"name":"a float64 of 22 digits","value":{"$number":"1e+21"},"hex":"04444b1ae4d6e2ef50"},
+    {
+      "name": "an object whose one key names a big integer",
+      "value": {"$object":{"$bigint":"1"}},
+      "hex": "07010724626967696e74050131"
+    },
+    {
+      "name": "two to the 53rd, a big integer",
+      "value": {"$bigint":"9007199254740992"},
+      "hex": "0b8080808080808020"
+    },
+    {
+      "name": "minus two to the 53rd, a big integer",
+      "value": {"$bigint":"-9007199254740992"},
+      "hex": "0bc080808080808020"
+    },
+    {
+      "name": "the largest big integer",
+      "value": {"$bigint":"18446744073709551615"},
+      "hex": "0bbfffffffffffffffff03"
+    },
+    {
+      "name": "the smallest big integer",
+      "value": {"$bigint":"-9223372036854775808"},
+      "hex": "0bc0808080808080808002"
+    },
+    {"name":"a decimal","value":{"$decimal":"123.45"},"hex":"0c02b9c001"},
+    {"name":"a decimal with a zero of its scale","value":{"$decimal":"1.10"},"hex":"0c02ae01"},
+    {"name":"the same number with another scale","value":{"$decimal":"1.1"},"hex":"0c010b"},
+    {"name":"a negative decimal below 1","value":{"$decimal":"-0.05"},"hex":"0c0245"},
+    {"name":"a decimal of the scale 0","value":{"$decimal":"100"},"hex":"0c00a401"},
+    {"name":"a decimal zero with a scale","value":{"$decimal":"0.00"},"hex":"0c0200"},
+    {
+      "name": "the largest decimal",
+      "value": {
+        "$decimal": "0.9999999999999999999999999999999999999999999999999999999999999999999999999999"
+      },
+      "hex": "0c4cbfffffffffffffffffffffd0b2dcf8a5ebddcb97a599f4abe992bbd0b6c5cc91ceb2dee102"
+    },
+    {"name":"the empty bytes","value":{"$bytes":""},"hex":"0a00"},
+    {"name":"bytes","value":{"$bytes":"AAEC/w=="},"hex":"0a04000102ff"},
+    {"name":"midnight","value":{"$time":"00:00:00"},"hex":"0d00"},
+    {"name":"a time","value":{"$time":"09:30:00"},"hex":"0d80e0e7f6ace307"},
+    {"name":"a time with a fraction","value":{"$time":"09:30:00.5"},"hex":"0d80aa9de5aee307"},
+    {
+      "name": "the last nanosecond of a day",
+      "value": {"$time":"23:59:59.999999999"},
+      "hex": "0dffffbb8ac9d213"
+    },
+    {"name":"a duration of 0","value":{"$duration":"PT0S"},"hex":"0e00000000"},
+    {"name":"a duration","value":{"$duration":"P1M2DT3.5S"},"hex":"0e0102038094ebdc03"},
+    {
+      "name": "a duration of every part",
+      "value": {"$duration":"P1Y2M3DT4H5M6.000000007S"},
+      "hex": "0e0e03b2e50107"
+    },
+    {"name":"a negative duration","value":{"$duration":"-P1D"},"hex":"0e00410000"},
+    {
+      "name": "a negative duration below a second",
+      "value": {"$duration":"-PT0.000000001S"},
+      "hex": "0e00000041"
+    },
+    {
+      "name": "a duration of both signs",
+      "value": {"$duration":{"months":1,"days":-2,"seconds":3,"nanoseconds":500000000}},
+      "hex": "0e0142038094ebdc03"
+    },
+    {
+      "name": "a reference",
+      "value": {"$reference":"1AAAAAAAAAAAA-1A"},
+      "hex": "0f10314141414141414141414141412d314100"
+    },
+    {
+      "name": "a reference to an opaque id",
+      "value": {"$reference":"osm/way/123"},
+      "hex": "0f0b6f736d2f7761792f31323300"
+    },
+    {
+      "name": "references nested",
+      "value": {
+        "target": {"featureId":{"$reference":"1AAAAAAAAAAAA-1A"}},
+        "ids": [{"$reference":"a"}]
+      },
+      "hex": "07020369647306010f016100067461726765740701096665617475726549640f10314141414141414141414141412d314100"
+    },
+    {
+      "name": "an object whose one key names a reference",
+      "value": {"$object":{"$reference":"a"}},
+      "hex": "07010a247265666572656e6365050161"
+    },
+    {
+      "name": "an object whose one key names a form of JSON",
+      "value": {"$object":{"$date":"not a date"}},
+      "hex": "0701052464617465050a6e6f7420612064617465"
+    },
+    {
+      "name": "an object of the key __proto__",
+      "value": {"__proto__":1},
+      "hex": "0701095f5f70726f746f5f5f0301"
+    },
+    {
+      "name": "a nested value",
+      "value": {"type":"Polygon","coordinates":[[[0,0],[1.5,0],[0,1],[0,0]]]},
+      "hex": "07020b636f6f7264696e61746573060106040602030003000602043ff8000000000000030006020300030106020300030004747970650507506f6c79676f6e"
+    }
+  ],
+  "invalid": [
+    {"name":"an integer not in its shortest form","hex":"038000"},
+    {"name":"the integer minus zero","hex":"0340"},
+    {"name":"an integer written as a float64","hex":"043ff0000000000000"},
+    {"name":"a NaN of other bits","hex":"047ff8000000000001"},
+    {"name":"a NaN with the sign bit","hex":"04fff8000000000000"},
+    {"name":"keys out of order","hex":"070205016203010501610302"},
+    {"name":"a key twice","hex":"070205016103010501610302"},
+    {"name":"a string that is not UTF-8","hex":"0501ff"},
+    {"name":"a length not in its shortest form","hex":"058000"},
+    {"name":"a byte left over","hex":"0000"},
+    {"name":"an unknown kind","hex":"10"},
+    {"name":"bytes that end early","hex":"0601"},
+    {"name":"a date that ends early","hex":"08"},
+    {"name":"a date after its range","hex":"088080808010"},
+    {"name":"a date before its range","hex":"08c180808010"},
+    {"name":"nanoseconds of a second of 1,000,000,000","hex":"09008094ebdc0300"},
+    {"name":"a bad mark of a zone","hex":"09000003"},
+    {"name":"an offset of a day","hex":"09000001a016"},
+    {"name":"a date-time after its range","hex":"09b7eb82bdef98040000"},
+    {"name":"a date-time before its range","hex":"09f8eb82bdef98040000"},
+    {"name":"a nanosecond after the last date-time","hex":"09b6eb82bdef980480c8f7f10200"},
+    {"name":"bytes that end early of their count","hex":"0a0200"},
+    {"name":"a big integer that is a number","hex":"0b01"},
+    {"name":"the largest safe integer as a big integer","hex":"0bbfffffffffffff1f"},
+    {"name":"a big integer of 2^64","hex":"0b80808080808080808004"},
+    {"name":"a big integer below -2^63","hex":"0bc1808080808080808002"},
+    {"name":"a big integer not in its shortest form","hex":"0b80808080808080a000"},
+    {"name":"a scale above 76","hex":"0c4d00"},
+    {
+      "name": "a coefficient of 77 digits",
+      "hex": "0c008080808080808080808080d1b2dcf8a5ebddcb97a599f4abe992bbd0b6c5cc91ceb2dee102"
+    },
+    {"name":"a time of a day","hex":"0d8080bc8ac9d213"},
+    {"name":"months of a duration of 2^31","hex":"0e8080808010000000"},
+    {"name":"the seconds and the nanoseconds of a duration of two signs","hex":"0e00000141"},
+    {"name":"nanoseconds of a duration of 1,000,000,000","hex":"0e00000080a8d6b907"},
+    {"name":"seconds of a duration of 2^53","hex":"0e0000808080808080802000"},
+    {"name":"a reference to the empty id","hex":"0f0000"},
+    {"name":"a reference with a member after its id","hex":"0f016101"},
+    {"name":"an array of more items than its bytes","hex":"06ffffffffffffff0f"},
+    {"name":"an object of more members than its bytes","hex":"07ffffffffffffff0f"},
+    {"name":"a key that is not UTF-8","hex":"070101ff00"},
+    {
+      "name": "an integer of more bytes than any",
+      "hex": "038080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808001"
+    },
+    {
+      "name": "an array of a count of more bytes than any",
+      "hex": "068080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808001"
+    },
+    {
+      "name": "an object of a count of more bytes than any",
+      "hex": "078080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808080808001"
+    }
+  ],
+  "readable": [
+    {
+      "name": "a date-time with 1 digit of a fraction",
+      "json": {"$datetime":"2026-10-16T00:30:00.1Z"},
+      "hex": "0988c08bad0d80c2d72f00"
+    },
+    {
+      "name": "a date-time with zeros at the end",
+      "json": {"$datetime":"2026-10-16T00:30:00.100000Z"},
+      "hex": "0988c08bad0d80c2d72f00"
+    },
+    {
+      "name": "a time with 9 digits of zeros",
+      "json": {"$time":"09:30:00.000000000"},
+      "hex": "0d80e0e7f6ace307"
+    },
+    {"name":"a duration of months beyond a year","json":{"$duration":"P14M"},"hex":"0e0e000000"},
+    {"name":"a duration of seconds only","json":{"$duration":"PT3600S"},"hex":"0e0000903800"},
+    {
+      "name": "a duration of its members",
+      "json": {"$duration":{"months":0,"days":1,"seconds":0,"nanoseconds":0}},
+      "hex": "0e00010000"
+    }
+  ],
+  "invalidJSON": [
+    {"name":"a big integer that is a number","json":{"$bigint":"1"}},
+    {"name":"a big integer with a leading zero","json":{"$bigint":"09007199254740993"}},
+    {"name":"a big integer of 2^64","json":{"$bigint":"18446744073709551616"}},
+    {"name":"a decimal -0","json":{"$decimal":"-0.0"}},
+    {"name":"a decimal with an exponent","json":{"$decimal":"1e3"}},
+    {"name":"a decimal with a leading zero","json":{"$decimal":"01.5"}},
+    {"name":"a base64 without its padding","json":{"$bytes":"AA"}},
+    {"name":"a base64 with bits after its last byte","json":{"$bytes":"AB=="}},
+    {"name":"a time of 24 hours","json":{"$time":"24:00:00"}},
+    {"name":"a time with 10 digits of a fraction","json":{"$time":"09:30:00.0000000001"}},
+    {
+      "name": "a date-time with 10 digits of a fraction",
+      "json": {"$datetime":"2026-10-16T00:30:00.0000000001Z"}
+    },
+    {"name":"a duration without a part","json":{"$duration":"P"}},
+    {"name":"a duration with a sign in a part","json":{"$duration":"P1M-2D"}},
+    {"name":"a duration with a fraction of a day","json":{"$duration":"P1.5D"}},
+    {
+      "name": "a duration of members of two signs of its seconds",
+      "json": {"$duration":{"months":0,"days":0,"seconds":1,"nanoseconds":-1}}
+    },
+    {"name":"a reference to the empty id","json":{"$reference":""}},
+    {"name":"a reference with members","json":{"$reference":{"id":"a","element":"b"}}},
+    {"name":"a number -0 written otherwise","json":{"$number":"-0.0"}},
+    {"name":"a safe integer as a number JSON cannot write","json":{"$number":"5"}},
+    {"name":"a float64 integer written otherwise","json":{"$number":"1.152921504606846976e18"}}
+  ],
+  "invalidText": [
+    {"name":"a number past float64","text":"1e999"},
+    {"name":"a negative number past float64 in an array","text":"[1, -1e999]"},
+    {"name":"a number past float64 of an exponent with zeros","text":"{\"a\":2E+0400}"},
+    {
+      "name": "a number past float64 of many digits",
+      "text": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.5"
+    },
+    {"name":"two values","text":"1 2"},
+    {"name":"an array that ends early","text":"[1"},
+    {"name":"no value","text":""},
+    {"name":"a string with a lone surrogate","text":"\"\\ud800\""}
+  ]
+}

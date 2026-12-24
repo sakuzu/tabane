@@ -1,0 +1,50 @@
+{
+  "description": "Revisions of cells of the names every object of some languages has (__proto__, constructor, toString), in one of two rows, and in both",
+  "input": {
+    "parent": "",
+    "stem": "V",
+    "columns": {"a":"value"},
+    "rows": [
+      {
+        "id": "1AAAAAAAAAAAA-1",
+        "values": {"a":1},
+        "revisions": {
+          "__proto__": [2,"1AAAAAAAAAAAA",1],
+          "constructor": [3,"F000000000001",1],
+          "toString": [4,"1AAAAAAAAAAAA",2]
+        }
+      },
+      {"id":"1AAAAAAAAAAAA-2","values":{"a":2},"revisions":{"toString":[4,"1AAAAAAAAAAAA",2]}}
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "a64d5d09a0fe95929671b7f362578950bfcd6a9332868360f6b600ce9c211a09",
+      "rows": 2,
+      "partEnds": [8,106],
+      "content": "54424e4201010262020215294a5294a5294af000000000000001010101020102000003563131000000010161020102020301020302010203095f5f70726f746f5f5f0b636f6e7374727563746f7208746f537472696e6703000000020001000001030101000102040002",
+      "stored": "54424e46020008080062620054424e4201010262020215294a5294a5294af000000000000001010101020102000003563131000000010161020102020301020302010203095f5f70726f746f5f5f0b636f6e7374727563746f7208746f537472696e6703000000020001000001030101000102040002",
+      "zstd": "54424e46020008080162600054424e420101026228b52ffd2062bd0200d2c5131db0271d0cc3906981016092049b75bc9662906879aa8d93ac6297c89452ef71d72eb7eedb96211d300797085e220566221d02985d1e22cc92ba5f77fd7ec16e6b0ca1dafbb6ddc6298c85e094c01f0100024802"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-1",
+      "parent": "",
+      "key": "V1111",
+      "revisions": {
+        "__proto__": [2,"1AAAAAAAAAAAA",1],
+        "constructor": [3,"F000000000001",1],
+        "toString": [4,"1AAAAAAAAAAAA",2]
+      },
+      "values": {"a":1}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-2",
+      "parent": "",
+      "key": "V1112",
+      "revisions": {"toString":[4,"1AAAAAAAAAAAA",2]},
+      "values": {"a":2}
+    }
+  ]
+}

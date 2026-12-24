@@ -1,0 +1,65 @@
+{
+  "description": "Rows of many parents in one page: rows that give no parent under the parent of the input, parents of one row and of more, rows whose keys follow each other in their parent (the form 0, from a number that is not 0 too), rows of keys of their own (the form 1), the same keys under two parents, parents that are no numbered id, and the manifest, whose entry names every parent once in the order of the rows",
+  "input": {
+    "parent": "L",
+    "stem": "V",
+    "columns": {"n":"value"},
+    "rows": [
+      {"id":"1AAAAAAAAAAAA-M","key":"V1111","values":{"n":0}},
+      {"id":"1AAAAAAAAAAAA-K","key":"V1112","values":{"n":1}},
+      {"id":"1AAAAAAAAAAAA-J","parent":"0000000000000-2","key":"V1114","values":{"n":2}},
+      {"id":"1AAAAAAAAAAAA-H","parent":"0000000000000-2","key":"V1115","values":{"n":0}},
+      {"id":"1AAAAAAAAAAAA-G","parent":"0000000000000-2","key":"V1116","values":{"n":1}},
+      {"id":"1AAAAAAAAAAAA-F","parent":"0000000000000-A","key":"V1111","values":{"n":2}},
+      {"id":"1AAAAAAAAAAAA-E","parent":"0000000000000-3","key":"V1111","values":{"n":0}},
+      {"id":"F000000000001-D","parent":"0000000000000-3","key":"V1113","values":{"n":1}},
+      {"id":"F000000000001-C","parent":"0000000000000-3","key":"b","values":{"n":2}},
+      {"id":"F000000000001-B","parent":"駅","key":"V12","values":{"n":0}},
+      {"id":"F000000000001-A","parent":"a","key":"V1111","values":{"n":1}},
+      {"id":"F000000000001-9","parent":"a","key":"V1112","values":{"n":2}}
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "d2efa3d30859a59b3237f043ebd4e721cf026124289266d09af5461f4fdffabf",
+      "rows": 12,
+      "partEnds": [9,202],
+      "content": "54424e4201010cc1010c0215294a5294a5294af0000000000000010c011401011301011201011101011001010f01010e01020d01020c01020b01020a010209010602014c000356313100030f303030303030303030303030302d32000356313103010f303030303030303030303030302d41000356313100030f303030303030303030303030302d33010356313101030001620103e9a78501035631310003563132020161000356313100000001016e0201030203000203010203020102030102030102030102030000",
+      "stored": "54424e460200090900c101c1010054424e4201010cc1010c0215294a5294a5294af0000000000000010c011401011301011201011101011001010f01010e01020d01020c01020b01020a010209010602014c000356313100030f303030303030303030303030302d32000356313103010f303030303030303030303030302d41000356313100030f303030303030303030303030302d33010356313101030001620103e9a78501035631310003563132020161000356313100000001016e0201030203000203010203020102030102030102030102030000",
+      "zstd": "54424e460200090901c1017f0054424e4201010cc10128b52ffd20c1b5030002471620902bc301b9ffff7fbe8f8aef70d75f7de33fa365af6774dbb6ae7d5f984b99645b79f92c2f5776567edb9a4cc792d174caeb3b1ed7613452b796a4834cc0012ee0038e3881173ebde10f8ff8c42b466ff328cc25f2a805510b005484ad828a1040e62160615433807041639d2d1ec0b00549"
+    }
+  ],
+  "rows": [
+    {"id":"1AAAAAAAAAAAA-M","parent":"L","key":"V1111","values":{"n":0}},
+    {"id":"1AAAAAAAAAAAA-K","parent":"L","key":"V1112","values":{"n":1}},
+    {"id":"1AAAAAAAAAAAA-J","parent":"0000000000000-2","key":"V1114","values":{"n":2}},
+    {"id":"1AAAAAAAAAAAA-H","parent":"0000000000000-2","key":"V1115","values":{"n":0}},
+    {"id":"1AAAAAAAAAAAA-G","parent":"0000000000000-2","key":"V1116","values":{"n":1}},
+    {"id":"1AAAAAAAAAAAA-F","parent":"0000000000000-A","key":"V1111","values":{"n":2}},
+    {"id":"1AAAAAAAAAAAA-E","parent":"0000000000000-3","key":"V1111","values":{"n":0}},
+    {"id":"F000000000001-D","parent":"0000000000000-3","key":"V1113","values":{"n":1}},
+    {"id":"F000000000001-C","parent":"0000000000000-3","key":"b","values":{"n":2}},
+    {"id":"F000000000001-B","parent":"駅","key":"V12","values":{"n":0}},
+    {"id":"F000000000001-A","parent":"a","key":"V1111","values":{"n":1}},
+    {"id":"F000000000001-9","parent":"a","key":"V1112","values":{"n":2}}
+  ],
+  "manifest": {
+    "coordinateSystem": {"system":"plane"},
+    "entries": [
+      {
+        "digest": "d2efa3d30859a59b3237f043ebd4e721cf026124289266d09af5461f4fdffabf",
+        "rowCount": 12,
+        "contentBytes": 202,
+        "extent": null,
+        "ids": [["1AAAAAAAAAAAA",14,20,7],["F000000000001",9,13,5]],
+        "keyRange": {
+          "parents": ["L","0000000000000-2","0000000000000-A","0000000000000-3","駅","a"],
+          "first": "V1111",
+          "last": "V1112"
+        }
+      }
+    ],
+    "content": "54424e4d070406626c6f636b73060107060c636f6e74656e744279746573038a030664696765737405406432656661336433303835396135396233323337663034336562643465373231636630323631323432383932363664303961663534363166346664666661626606657874656e74000369647306020604050d31414141414141414141414141030e031403070604050d463030303030303030303030310309030d0305086b657952616e6765070305666972737405055631313131046c6173740505563131313207706172656e7473060605014c050f303030303030303030303030302d32050f303030303030303030303030302d41050f303030303030303030303030302d330503e9a78505016108726f77436f756e74030c10636f6f7264696e61746553797374656d07010673797374656d0505706c616e6509706172746974696f6e0701047479706505056f7264657206746162616e650301",
+    "digest": "c4fdf5ee18bdbf46076785b510e6a5d664da94b279d523f2032d616ff05e3bbe"
+  }
+}

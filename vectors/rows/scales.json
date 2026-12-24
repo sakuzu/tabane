@@ -1,0 +1,134 @@
+{
+  "description": "The two forms of the scales of the points of a form, in xyz: a form whose dimensions share one scale and one bit per row (a row of no decimal value among them), a form whose dimensions each have their own, a form of no decimal value, and a form of the same scales but other bits",
+  "input": {
+    "parent": "",
+    "stem": "s",
+    "columns": {"shape":"shape"},
+    "rows": [
+      {
+        "id": "1AAAAAAAAAAAA-1",
+        "values": {"shape":{"name":"shared","depth":0,"points":[1.25,2.5,3.75]}},
+        "dimensions": "xyz"
+      },
+      {
+        "id": "1AAAAAAAAAAAA-2",
+        "values": {"shape":{"name":"shared","depth":0,"points":[1,2.75,3]}},
+        "dimensions": "xyz"
+      },
+      {
+        "id": "1AAAAAAAAAAAA-8",
+        "values": {
+          "shape": {
+            "name": "shared",
+            "depth": 0,
+            "points": [0.30000000000000004,0.7999999999999999,{"$f64":"8000000000000000"}]
+          }
+        },
+        "dimensions": "xyz"
+      },
+      {
+        "id": "1AAAAAAAAAAAA-3",
+        "values": {"shape":{"name":"own","depth":0,"points":[1.234567,2.345678,10]}},
+        "dimensions": "xyz"
+      },
+      {
+        "id": "1AAAAAAAAAAAA-4",
+        "values": {"shape":{"name":"own","depth":0,"points":[1.5,2.5,11]}},
+        "dimensions": "xyz"
+      },
+      {
+        "id": "1AAAAAAAAAAAA-5",
+        "values": {
+          "shape": {
+            "name": "floats",
+            "depth": 0,
+            "points": [0.30000000000000004,0.7999999999999999,{"$f64":"8000000000000000"}]
+          }
+        },
+        "dimensions": "xyz"
+      },
+      {
+        "id": "1AAAAAAAAAAAA-6",
+        "values": {"shape":{"name":"bits","depth":0,"points":[1.5,2.5,0.30000000000000004]}},
+        "dimensions": "xyz"
+      },
+      {
+        "id": "1AAAAAAAAAAAA-7",
+        "values": {"shape":{"name":"bits","depth":0,"points":[0.30000000000000004,3.5,4.5]}},
+        "dimensions": "xyz"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "digest": "c49851535ffc1fd7dd242694620e1f2335e09324fb198516878cb35850eb0904",
+      "rows": 8,
+      "partEnds": [9,219],
+      "content": "54424e42010108d201080115294a5294a5294a030101020108010103050108000003733131000000010573686170650001040673686172656400036f776e0006666c6f617473000462697473000101010202030404020303bd015903ba031904b705cb010ac5dffa666666666666800ac5effd3333333333332002c0044206030787da960199b320000603078eab9e0292eb12000003020a0100410ac5dffa666666666666800ac5effd3333333333332002c004420101010f0ac5dffa66666666666680010302190a000102012d0ac5dffa666666666666800000",
+      "stored": "54424e460200090900d201d2010054424e42010108d201080115294a5294a5294a030101020108010103050108000003733131000000010573686170650001040673686172656400036f776e0006666c6f617473000462697473000101010202030404020303bd015903ba031904b705cb010ac5dffa666666666666800ac5effd3333333333332002c0044206030787da960199b320000603078eab9e0292eb12000003020a0100410ac5dffa666666666666800ac5effd3333333333332002c004420101010f0ac5dffa66666666666680010302190a000102012d0ac5dffa666666666666800000",
+      "zstd": "54424e460200090901d201ad010054424e42010108d20128b52ffd20d22505008289242f7055d301803d14c77a098f7d20e83a43fe170a821f5d1059476d6a940c4851c78d8743c4f0aab13f5e6cbdc99632a536e27a4b4af785ff0a5feada06838c763e1869a32b10e71b828bb4710105b44a241c7cd2b221147cf2035108520bb08d07ec2a84abfadfd38338a0a79775912d5a52e9d60f8d927133c25b9b64dc8c6efbbae6dad3a3fda7ebbf98e5d13030ebf0290500380d0aca20d2ca3e20055ec00c"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1AAAAAAAAAAAA-1",
+      "parent": "",
+      "key": "s1111",
+      "values": {"shape":{"name":"shared","depth":0,"points":[1.25,2.5,3.75]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-2",
+      "parent": "",
+      "key": "s1112",
+      "values": {"shape":{"name":"shared","depth":0,"points":[1,2.75,3]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-8",
+      "parent": "",
+      "key": "s1113",
+      "values": {
+        "shape": {
+          "name": "shared",
+          "depth": 0,
+          "points": [0.30000000000000004,0.7999999999999999,{"$f64":"8000000000000000"}]
+        }
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-3",
+      "parent": "",
+      "key": "s1114",
+      "values": {"shape":{"name":"own","depth":0,"points":[1.234567,2.345678,10]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-4",
+      "parent": "",
+      "key": "s1115",
+      "values": {"shape":{"name":"own","depth":0,"points":[1.5,2.5,11]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-5",
+      "parent": "",
+      "key": "s1116",
+      "values": {
+        "shape": {
+          "name": "floats",
+          "depth": 0,
+          "points": [0.30000000000000004,0.7999999999999999,{"$f64":"8000000000000000"}]
+        }
+      }
+    },
+    {
+      "id": "1AAAAAAAAAAAA-6",
+      "parent": "",
+      "key": "s1117",
+      "values": {"shape":{"name":"bits","depth":0,"points":[1.5,2.5,0.30000000000000004]}}
+    },
+    {
+      "id": "1AAAAAAAAAAAA-7",
+      "parent": "",
+      "key": "s1118",
+      "values": {"shape":{"name":"bits","depth":0,"points":[0.30000000000000004,3.5,4.5]}}
+    }
+  ]
+}
